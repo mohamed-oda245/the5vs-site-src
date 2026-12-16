@@ -28,3 +28,8 @@ WhatsApp number is the verified one; no key or placeholder text is on a page.
 Run `npm test` before publishing. The price-lock check turns red at midnight in Cairo
 at the start of 31 December 2026. Update the offer before publishing again if it fails.
 The Arabic About page links to the English homepage; there is no English About page.
+
+Check the status from a fresh request to the live URL, not a cached preview.
+On 16 December 2026, a preview showed an English About page while a direct request
+to `/en/about/` returned 404. For deploy checks, compare the response with the
+expected files as well as checking the status.
