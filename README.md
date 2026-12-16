@@ -12,3 +12,19 @@ Every change to that page goes through a commit here. Vercel deploys `main` on p
 Do not edit the deployed copy by hand. If a price or a claim changes, change it here and let the deploy run.
 
 Pricing shape (set 11 December 2026): zero setup fee, 1,500 EGP a month, first invoice after two weeks, cancel anytime, price fixed for twelve months for anyone starting before 31 December 2026.
+
+## Tests
+
+    npm test          # or: node test/site.test.js
+
+Twelve checks on the files in this repo, because the failures that matter on a public
+site are silent: it still loads when two pages disagree on the price. The price is the
+approved 1,500 a month on both the Arabic and the English page and the two agree on
+every number they quote; the retired 9,000 appears nowhere; no percentage, multiplier,
+case study or testimonial claim; both pages still say there are no client results yet;
+the "starts before 31 December" price lock has not expired; internal links resolve; the
+WhatsApp number is the verified one; no key or placeholder text is on a page.
+
+Run `npm test` before publishing. The price-lock check turns red at midnight in Cairo
+at the start of 31 December 2026. Update the offer before publishing again if it fails.
+The Arabic About page links to the English homepage; there is no English About page.
