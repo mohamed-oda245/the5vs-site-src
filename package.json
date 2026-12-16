@@ -1,0 +1,12 @@
+{
+  "name": "the5vs-site-src",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Source of truth for the The5Vs public site, with the contract test that guards what the site claims",
+  "scripts": {
+    "test": "node test/site.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
